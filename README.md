@@ -6,6 +6,60 @@ The code is structured for readability, scalability, and ease of understanding, 
 
 ---
 
+##ARCHITECTURE FLOW
+┌──────────────┐
+│     USER     │
+│ (Admin)      │
+└──────┬───────┘
+│
+▼
+┌──────────────────────┐
+│     Main.java        │
+│ (Menu / Console UI)  │
+│                      │
+│ - Show menu          │
+│ - Read input         │
+│ - Call services      │
+└──────┬───────────────┘
+│
+▼
+┌──────────────────────┐
+│   SERVICE LAYER      │
+│                      │
+│ StudentService       │
+│ CourseService        │
+│ EnrollmentService    │
+│                      │
+│ - Business rules     │
+│ - Validation         │
+│ - Create entities    │
+└──────┬───────────────┘
+│
+▼
+┌──────────────────────┐
+│  REPOSITORY LAYER    │
+│                      │
+│ StudentRepository    │
+│ CourseRepository     │
+│ EnrollmentRepository │
+│                      │
+│ - ArrayList storage  │
+│ - save / find        │
+└──────┬───────────────┘
+│
+▼
+┌──────────────────────┐
+│   ENTITY LAYER       │
+│                      │
+│ Student              │
+│ Course               │
+│ Enrollment           │
+│ Person               │
+│                      │
+│ - Data only          │
+└──────────────────────┘
+
+
 ## How to Compile and Run
 
 ### Prerequisites
